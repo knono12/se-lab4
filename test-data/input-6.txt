@@ -1,0 +1,5 @@
+# mindkét torpedóval akarunk lőni, de egyik mindig üres
+GT4500,0,0,10,0
+TORPEDO,ALL
+GT4500,4,0,0,0
+TORPEDO,ALL

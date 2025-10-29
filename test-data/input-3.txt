@@ -1,0 +1,2 @@
+# Tüzelni akarunk, de nem létezik hajó
+TORPEDO,ALL
